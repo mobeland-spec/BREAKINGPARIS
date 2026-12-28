@@ -1,0 +1,30 @@
+BREAKING PARIS - MODE D'EMPLOI
+==============================
+
+VIDÉO DE CHARGEMENT
+-------------------
+intro.mp4 = ta vidéo Breaking Paris (Br + Pa) 13s
++ son original du générique Breaking Bad
+→ synchronisés (la dernière image est maintenue jusqu'à la fin du son)
+
+TITRE PAGE D'ENTRÉE
+-------------------
+Dans admin.html → section "Titre de la page d'entrée"
+Tu peux changer les 2 lignes (ex: BREAKING / PARIS)
+Le titre s'affiche en rouge sur 2 lignes.
+
+THÈME
+-----
+Violet néon (plus de vert)
+
+MODIFIER LE MENU
+----------------
+1. Double-clique sur admin.html
+2. Change titre, produits, prix, images
+3. Télécharge menu.js
+4. Remplace l'ancien menu.js
+5. Remets le dossier en ligne
+
+CONTACT
+-------
+Telegram : CocoParis75m
